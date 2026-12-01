@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e9">
+  <meta name="description" content="Discover Aromic Essence masalas and honey.">
+  <title>Aromic Essence | Pure Flavours, Natural Goodness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Aromic Essence home">
+    <span class="brand-mark">A</span><span>AROMIC <i>ESSENCE</i></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#home">Home</a><a href="#masalas">Masalas</a><a href="#honey">Honey</a><a href="#about">Our Story</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="cart-open" id="cartOpen" aria-label="Open shopping cart">Cart <span id="cartCount">0</span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">A LITTLE MORE FLAVOUR IN EVERYDAY LIFE</p>
+    <h1>Good food begins<br>with <em>good ingredients.</em></h1>
+    <p class="hero-text">Discover thoughtfully packed masalas and honey, bringing warmth, aroma and goodness to your kitchen.</p>
+    <div class="hero-actions"><a class="btn btn-dark" href="#masalas">Explore masalas</a><a class="text-link" href="#honey">Discover our honey <span>↗</span></a></div>
+    <div class="hero-note"><span>✳</span> Pure flavours. Natural goodness.</div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-photo"><img src="assets/products/lakadong turmeric powder 150g bottle.jpeg" alt="Aromic Essence Lakadong turmeric product"></div>
+    <div class="hero-stamp">MADE FOR<br>YOUR KITCHEN</div>
+    <div class="hero-caption">The little details make<br>every meal memorable.</div>
+  </div>
+</section>
+
+<section class="intro-strip">
+  <div><span class="strip-icon">✳</span><span>Everyday essentials, thoughtfully selected</span></div>
+  <div><span class="strip-icon">✳</span><span>Beautifully packed</span></div>
+  <div><span class="strip-icon">✳</span><span>Made to bring flavour home</span></div>
+</section>
+
+<section class="shop-section" id="masalas">
+  <div class="section-heading">
+    <div><p class="eyebrow">THE SPICE COLLECTION</p><h2>Bring home the <em>aroma.</em></h2><p>Explore our masalas in jars and pouches, with a size for every kitchen.</p></div>
+    <span class="section-count">01 / MASALAS</span>
+  </div>
+  <div class="filters" id="masalaFilters">
+    <button class="filter active" data-filter="All">All masalas</button>
+    <button class="filter" data-filter="Lakadong Turmeric Powder">Turmeric</button>
+    <button class="filter" data-filter="Cinnamon Sticks">Cinnamon sticks</button>
+    <button class="filter" data-filter="Cinnamon Powder">Cinnamon powder</button>
+    <button class="filter" data-filter="Ginger Powder">Ginger</button>
+    <button class="filter" data-filter="Bay Leaf Powder">Bay leaf</button>
+    <button class="filter" data-filter="Black Pepper">Black pepper</button>
+    <button class="filter" data-filter="Mountain Pepper">Mountain pepper</button>
+  </div>
+  <div class="product-grid" id="masalaGrid"></div>
+</section>
+
+<section class="honey-section" id="honey">
+  <div class="honey-visual"><img src="assets/products/khasi mandarin honey.jpeg" alt="Khasi Mandarin Honey"></div>
+  <div class="honey-copy">
+    <p class="eyebrow">A TOUCH OF NATURAL SWEETNESS</p>
+    <h2>Something sweet,<br><em>from nature.</em></h2>
+    <p>Explore our honey collection, available in two convenient sizes.</p>
+    <a class="btn btn-light" href="#honeyProducts">Shop honey</a>
+    <span class="honey-decoration">SWEETNESS IN ITS SIMPLEST FORM</span>
+  </div>
+</section>
+<section class="shop-section honey-products" id="honeyProducts">
+  <div class="section-heading">
+    <div><p class="eyebrow">THE HONEY COLLECTION</p><h2>Sweeten the <em>little moments.</em></h2><p>Choose your favourite honey in 100g or 250g.</p></div>
+    <span class="section-count">02 / HONEY</span>
+  </div>
+  <div class="product-grid honey-grid" id="honeyGrid"></div>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-number">A / E</div>
+  <div><p class="eyebrow">A NOTE FROM AROMIC ESSENCE</p><h2>Made for the joy<br>of <em>everyday cooking.</em></h2></div>
+  <p>At Aromic Essence, we believe the right ingredients make everyday meals feel special. Explore our collection of masalas and honey, thoughtfully presented for your home.</p>
+</section>
+
+<section class="contact-section" id="contact">
+  <div><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h2>Need a little <em>help?</em></h2><p>Have a question about a product or your order? Get in touch with us on WhatsApp.</p></div>
+  <a class="btn btn-dark" href="https://wa.me/917085920589?text=Hello%20Aromic%20Essence%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+</section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">A</span><span>AROMIC <i>ESSENCE</i></span></a><span>Pure flavours. Natural goodness.</span><span>© <span id="year"></span> Aromic Essence</span></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart</h2></div><button class="icon-button" id="cartClose" aria-label="Close cart">×</button></div>
+  <div class="cart-items" id="cartItems"><div class="empty-cart">Your cart is waiting for something lovely.</div></div>
+  <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><p class="cart-note">Delivery and final availability will be confirmed directly with you.</p><button class="btn btn-dark checkout-btn" id="checkoutBtn">Continue on WhatsApp ↗</button></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
